@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Max Dammers",
+    "sort": "Dammers",
+    "session": "entrepreneurs",
+    "confirmed": true,
+    "nl": "Max Dammers is sinds 1996 eigenaar van Bureau Max in Apeldoorn, een digitaal bureau dat design, business, marketing en technologie combineert. Hij noemt zichzelf strategisch storyteller en praat graag over communicatie, leiderschap en digitale transformatie, op zoek naar het diepere verhaal. In het ondernemerspanel bespreekt hij zakendoen met het onbekende.",
+    "en": "Max Dammers has owned Bureau Max in Apeldoorn since 1996, a digital agency combining design, business, marketing and technology. He describes himself as a strategic storyteller who likes talking about communication, leadership and digital transformation in search of the deeper story. In the entrepreneurs’ panel he discusses doing business with the unknown.",
+    "organisation": "Bureau Max",
+    "organisation_url": "https://www.max.nl/",
+    "profile": "https://www.linkedin.com/in/maxdammers/"
+  },
+  {
+    "name": "Ron Foppen",
+    "sort": "Foppen",
+    "organisation": "Ayonas BV",
+    "session": "entrepreneurs",
+    "profile": "https://www.linkedin.com/in/ron-foppen-6a698480/",
+    "portrait": "https://a.storyblok.com/f/290827487058644/0d2aaa4b20/tobii-ron-foppen-ayonas.jpg",
+    "credit": "https://www.tobii.com/events/enhancing-training-for-a-safer-future-on-the-road",
+    "nl": "Ron Foppen is oprichter en eigenaar van Ayonas BV in Harderwijk, gespecialiseerd in voortgezette en specialistische rijopleidingen voor overheid en semioverheid, en examinator voor brandweerchauffeurs bij het NIPV. Hij zet sinds kort AI in om tijd te winnen en denkt na over de balans tussen werk, vrije tijd en nalatenschap: hoe neem je een besluit waarvan de uitkomst onzeker is, en hoe neem je je organisatie daarin mee?",
+    "en": "Ron Foppen is founder and owner of Ayonas BV in Harderwijk, which specialises in advanced driver training for government and public-sector organisations, and examines fire-service drivers for the NIPV. He has recently begun using AI to free up time and reflects on the balance between work, leisure and legacy: how do you take a decision whose outcome is uncertain, and how do you bring your organisation along?",
+    "confirmed": true
+  },
+  {
+    "name": "Madelon Pfeiffer",
+    "sort": "Pfeiffer",
+    "organisation": "Rabo Partnerships",
+    "session": "corporate",
+    "profile": "https://nl.linkedin.com/in/madelonpfeiffer",
+    "nl": "Madelon Pfeiffer leidt bij Rabo Partnerships het team Digital Solutions Delivery, dat werkt aan klimaatbestendige en digitale oplossingen voor financiële instellingen en kleine boeren. Eerder was zij Team Lead Farmer Impact en regiomanager Afrika bij de Rabo Foundation. Zij is bestuurslid van AMEA en alumna van Nyenrode. Zij neemt deel aan het middagpanel over spiritualiteit in een bedrijfsomgeving.",
+    "en": "Madelon Pfeiffer leads the Digital Solutions Delivery team at Rabo Partnerships, which develops climate-resilience and digital solutions for financial institutions and smallholder farmers. She previously led the Farmer Impact team and was Rabo Foundation’s regional manager for Africa. She serves on the board of AMEA and is a Nyenrode alumna. She joins the afternoon panel on spirituality in a corporate setting.",
+    "confirmed": true
+  },
+  {
+    "name": "Eric Roosen",
+    "sort": "Roosen",
+    "organisation": "Star Sock B.V.",
+    "session": "entrepreneurs",
+    "profile": "https://nl.linkedin.com/in/ericroosen",
+    "portrait": "https://www.regio-business.nl/media/2486529/star-sock.jpg",
+    "credit": "https://www.regio-business.nl/magazines/archief/editie-midden-brabant/juli-aug-2016/ondernemen-met-visie-eric-roosen/",
+    "nl": "Eric werkte bij Star Sock aan sokken van gerecyclede visnetten.",
+    "en": "At Star Sock, Eric worked on making socks from recycled fishing nets."
+  },
+  {
+    "name": "Anne Smulders",
+    "confirmed": true,
+    "organisation_url": "https://www.bloeij.nl/",
+    "sort": "Smulders",
+    "organisation": "Bloeij",
+    "session": "corporate",
+    "profile": "https://www.bloeij.nl/over-ons/ons-team/anne-smulders",
+    "portrait": "https://werkenbij.driessengroep.nl/sites/default/files/styles/small/public/media/2021/05/Anne%20Smulders.jpg?itok=zhSG52so",
+    "credit": "https://werkenbij.driessengroep.nl/bedrijven/bloeij",
+    "nl": "Anne is directeur van arbodienst Bloeij en werkt er ook als trainer en spreker. In het middagpanel vertelt ze hoe spiritualiteit een plaats krijgt in haar werk.",
+    "en": "Anne directs Bloeij, an occupational health service, where she also works as a trainer and speaker. In the afternoon panel, she will share how spirituality informs her work."
+  },
+  {
+    "name": "Willemieke de Waal",
+    "sort": "Waal",
+    "organisation": "Kennemer Duincampings",
+    "organisation_url": "https://www.kennemerduincampings.nl/",
+    "session": "corporate",
+    "confirmed": true,
+    "nl": "Willemieke de Waal is sinds 2009 algemeen directeur van de Kennemer Duincampings, de commerciële dochter van PWN met drie campings en horeca in de Noord-Hollandse duinen. Daarnaast is zij voorzitter van de raad van commissarissen van Stichting Landzijde, bestuursvoorzitter van Camping Zeeburg en hoofdbestuurslid van HISWA-RECRON. Bij KDC speelt op dit moment de vraag hoe AI de menselijke maat beïnvloedt; dat perspectief brengt zij in het middagpanel in.",
+    "en": "Willemieke de Waal has been managing director of De Kennemer Duincampings since 2009, the commercial subsidiary of PWN with three campsites and hospitality businesses in the North Holland dunes. She also chairs the supervisory board of Stichting Landzijde and the board of Camping Zeeburg, and sits on the national board of HISWA-RECRON. At KDC, how AI affects the human scale of work is a live question; she brings that perspective to the afternoon panel.",
+    "profile": "https://www.linkedin.com/in/willemieke-de-waal-kaandorp-8a8b937/"
+  }
+]

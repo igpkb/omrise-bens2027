@@ -1,0 +1,212 @@
+{
+  "sim": {
+    "title": "Spirituality in Management",
+    "accent": "#314C78",
+    "nl": {
+      "lead": "Vind onderzoek dat aansluit bij een vraag over spiritualiteit op het werk.",
+      "features": [
+        [
+          "Volg een thema",
+          "Vergelijk hoe een onderwerp door de jaren heen en in verschillende managementtijdschriften aan bod komt."
+        ],
+        [
+          "Bouw een leeslijst",
+          "Verken artikelen, boeken en onderzoekers rond je vraag en kies een publicatie om verder te lezen."
+        ],
+        [
+          "Kies je begrippen",
+          "Bekijk hoe onderzoekers begrippen omschrijven en welke meetinstrumenten zij daarvoor gebruiken."
+        ]
+      ],
+      "start": "Begin met één vraag uit je werk. Welke zoekterm zou iemand uit een andere discipline gebruiken?",
+      "caption": "Fragment van de toegangspagina van het SiM Literature Dashboard."
+    },
+    "en": {
+      "lead": "Find research that speaks to a question about spirituality at work.",
+      "features": [
+        [
+          "Follow a theme",
+          "Compare how a topic appears over time and across management journals."
+        ],
+        [
+          "Build a reading list",
+          "Explore papers, books and researchers around your question, then choose a publication to read in depth."
+        ],
+        [
+          "Choose your terms",
+          "Look up concepts and measures to see how researchers define and study the experience you have in mind."
+        ]
+      ],
+      "start": "Start with a question from work. What search term might a colleague from another discipline use?",
+      "caption": "An excerpt from the SiM Literature Dashboard access page."
+    }
+  },
+  "rur": {
+    "title": "Rethinking the University",
+    "accent": "#365B56",
+    "nl": {
+      "lead": "Onderzoek waartoe een universiteit dient wanneer kennis overal toegankelijk is.",
+      "features": [
+        [
+          "Verken de 15 hoofdstukken",
+          "Kies een hoofdstuk over de toekomst van de universiteit en bespreek één uitgangspunt met collega’s."
+        ],
+        [
+          "Doe de University Scan",
+          "Gebruik de vragen van de scan om te bespreken waar jullie instelling nu staat."
+        ],
+        [
+          "Bereid een gesprek voor",
+          "Gebruik de figuren en presentaties om studenten of collega’s over het doel van onderwijs te laten nadenken."
+        ]
+      ],
+      "start": "Welke vorm van kennis verdient in jouw opleiding meer ruimte?",
+      "caption": "Platformfiguur over de universiteit als kennisbron en als plek voor wijsheid. Boekomslag © Springer Nature."
+    },
+    "en": {
+      "lead": "Ask what a university is for when knowledge is available everywhere.",
+      "features": [
+        [
+          "Explore the 15 chapters",
+          "Choose a chapter on the future of the university and discuss one of its assumptions with colleagues."
+        ],
+        [
+          "Take the University Scan",
+          "Use the scan’s questions to discuss where your institution stands today."
+        ],
+        [
+          "Plan a conversation",
+          "Use the downloadable figures and slides to start a discussion with students or colleagues about the purpose of education."
+        ]
+      ],
+      "start": "Which way of knowing deserves more space in your programme?",
+      "caption": "Platform figure on the shift from repository to wisdom institution. Book cover © Springer Nature."
+    }
+  },
+  "ist": {
+    "title": "Integrating Simplification",
+    "accent": "#8B481C",
+    "nl": {
+      "lead": "Leer van Buurtzorg hoe een team zijn werk kan vereenvoudigen vanuit de behoeften van de cliënt.",
+      "features": [
+        [
+          "Bekijk de casus Buurtzorg",
+          "Verken in 11 hoofdstukken hoe wijkteams zorg organiseren en hoe de theorie daaruit voortkwam."
+        ],
+        [
+          "Doe de organisatiescan",
+          "Gebruik de vragen om een routine te onderzoeken die jouw team onnodig veel tijd kost."
+        ],
+        [
+          "Probeer de drie principes",
+          "Bespreek wat de cliënt nodig heeft, welke gewoonte je kunt herzien en hoe je een eenvoudiger aanpak uitprobeert."
+        ]
+      ],
+      "start": "Welke stap in jullie werkproces zou de cliënt zelf weglaten?",
+      "caption": "De drie principes uit het platform, naast het boek Organizational Innovation by Integrating Simplification. Omslag © Springer."
+    },
+    "en": {
+      "lead": "Learn from Buurtzorg how a team can simplify its work around what a client needs.",
+      "features": [
+        [
+          "Explore the Buurtzorg case",
+          "Follow 11 chapters on how neighbourhood teams organise care and how the theory grew out of their practice."
+        ],
+        [
+          "Take the Organization Scan",
+          "Use the questions to examine a routine that takes more time than your team thinks it should."
+        ],
+        [
+          "Try the three principles",
+          "Discuss what the client needs, which habit to rethink and how to put a simpler approach into practice."
+        ]
+      ],
+      "start": "Which step in your workflow would the client choose to leave out?",
+      "caption": "The platform’s three principles alongside Organizational Innovation by Integrating Simplification. Cover © Springer."
+    }
+  },
+  "ii": {
+    "title": "Understanding Integrative Intelligence",
+    "accent": "#614070",
+    "nl": {
+      "lead": "Onderzoek hoe je verschillende perspectieven meeneemt in één besluit.",
+      "features": [
+        [
+          "Verken het S-model",
+          "Bekijk de begrippen en de twaalf stations van het model om een lastig besluit stap voor stap te onderzoeken."
+        ],
+        [
+          "Doe de zelfscan",
+          "Gebruik de vragen om na te gaan welke perspectieven je vanzelf meeneemt en welke je verder wilt onderzoeken."
+        ],
+        [
+          "Werk met de figuren",
+          "Kies een figuur uit het platform en laat twee collega’s dezelfde situatie vanuit hun eigen wereldbeeld beschrijven."
+        ]
+      ],
+      "start": "Wie ziet jouw besluit vanuit een ander perspectief, en wat zou je die persoon willen vragen?",
+      "caption": "Een figuur over wereldbeelden uit het platform en het boek Understanding Integrative Intelligence. Omslag © Praan Uitgeverij."
+    },
+    "en": {
+      "lead": "Explore how several perspectives can inform a single decision.",
+      "features": [
+        [
+          "Explore the S-Model",
+          "Use its concepts and twelve stations to work through a difficult decision step by step."
+        ],
+        [
+          "Take the self-scan",
+          "Use the questions to reflect on which perspectives come naturally and which you want to examine more closely."
+        ],
+        [
+          "Work with the figures",
+          "Choose a platform figure and invite two colleagues to describe the same situation from their own worldviews."
+        ]
+      ],
+      "start": "Who sees your decision differently, and what would you like to ask them?",
+      "caption": "A platform figure on worldviews alongside Understanding Integrative Intelligence. Cover © Praan Uitgeverij."
+    }
+  },
+  "bae": {
+    "title": "De Buurt als Ecosysteem",
+    "accent": "#2B6653",
+    "nl": {
+      "lead": "Ontdek met de Community Nursing Atlas hoe buurten wereldwijd hun zorg organiseren.",
+      "features": [
+        [
+          "Kies een land",
+          "Open een landenprofiel en ontdek hoe de plaatselijke wijkverpleegkundige heet en welke taken bij die rol horen."
+        ],
+        [
+          "Neem een rapport mee",
+          "Download het landenrapport om in je team te bespreken hoe de lokale aanpak verschilt van die in je eigen buurt."
+        ],
+        [
+          "Verdiep of toets je kennis",
+          "Gebruik de literatuur om een bron terug te vinden of de kennisquiz om een voorbeeld beter te onthouden."
+        ]
+      ],
+      "start": "Wat uit een andere buurt zou hier kunnen werken, en wat zou je eerst moeten aanpassen?",
+      "caption": "Nederland in de Community Nursing Atlas. Het landenrapport en de illustratie komen uit de atlas."
+    },
+    "en": {
+      "lead": "Discover how neighbourhoods around the world organise care with the Community Nursing Atlas.",
+      "features": [
+        [
+          "Choose a country",
+          "Open a country profile to learn the local name for a community nurse and what the role involves."
+        ],
+        [
+          "Take a report to your team",
+          "Download a country report and discuss how its approach to care differs from practice in your neighbourhood."
+        ],
+        [
+          "Follow up or test yourself",
+          "Use the literature section to trace a source, or try a training quiz to revisit what you learned."
+        ]
+      ],
+      "start": "What could work in your neighbourhood, and what would you need to adapt first?",
+      "caption": "The Netherlands in the Community Nursing Atlas. The country report and illustration are from the atlas."
+    }
+  }
+}

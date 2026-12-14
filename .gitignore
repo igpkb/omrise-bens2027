@@ -1,0 +1,9 @@
+# Not published: organiser notes, unreleased speaker material, local tooling
+/editorial-hold/
+/registration/
+/.openai/
+__pycache__/
+*.pyc
+.~lock.*
+Thumbs.db
+Desktop.ini
