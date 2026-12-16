@@ -203,3 +203,9 @@ img.partner-logo--msr,.partner-card img.partner-logo--msr {object-fit:cover;obje
 .partner-directory h2 {margin:0 0 .75rem;font-size:1.55rem}
 .partner-directory .partner-brand {margin-bottom:.5rem;justify-items:start;height:6rem}
 .partner-directory p {font-size:1rem;margin:.4rem 0 .75rem}
+
+/* Contributor organisation logos (speaker entry and workshop card) */
+.org-logo {display:inline-block;flex:none;line-height:0;text-decoration:none}
+.org-logo img {display:block;width:auto;height:5rem;max-width:100%}
+.speaker-heading .org-logo {margin-top:.6rem}
+.credit-row {display:flex;align-items:center;justify-content:space-between;gap:1rem}
