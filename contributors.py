@@ -19,6 +19,20 @@ ORCIDS = {
     "sharda-nandram": "0000-0003-2090-3840",
 }
 
+# Organisation logos supplied by contributors: asset in dist, name, website, pixel size.
+ORG_LOGOS = {
+    "monique-runge": ("assets/twinmore.png", "TwinMore", "https://www.twinmoreconsulting.com/", 480, 311),
+}
+
+
+def org_logo(key):
+    """Linked organisation logo for a contributor, or nothing when none was supplied."""
+    if key not in ORG_LOGOS:
+        return ""
+    asset, name, url, width, height = ORG_LOGOS[key]
+    return (f'<a class="org-logo" href="{url}"><img src="{asset}" alt="{name}" '
+            f'width="{width}" height="{height}" loading="lazy"></a>')
+
 
 def speaker_directory(lang, home):
     def t(nl, en): return nl if lang == "nl" else en
@@ -41,7 +55,7 @@ def speaker_directory(lang, home):
          t(f"In het {panel} bespreekt hij met gespreksleider Sharda Nandram wie bij veranderingen in de wijkzorg over de volgende stap beslist.",f"In the {panel}, he and moderator Sharda Nandram discuss who decides what happens next when neighbourhood care changes.")),
         ("monique-runge","assets/monique-runge.jpg",t("Oprichter","Founder"),"TwinMore","https://www.twinmoreconsulting.com/","https://nl.linkedin.com/in/monique-kleinveld-runge",
          t("Monique Runge helpt organisaties om mensen en AI te laten samenwerken in hun bedrijfsprocessen. In ‘Maktub’, haar hoofdstuk in het symposiumboek, beschrijft ze de betekenis van De Alchemist voor haar eigen werk.","Monique Runge helps organisations bring people and AI together in their operations. In ‘Maktub’, her chapter in the symposium book, she reflects on what reading The Alchemist meant for her own work."),
-         workshop("shepherd",t("Workshop 5 · Mens zijn in het tijdperk van AI","Workshop 5 · Being human in the age of AI"))),
+         workshop("shepherd",t("Workshop 5 · AI weet het. En jij?","Workshop 5 · AI knows. Do you?"))),
         ("sharda-nandram", "assets/sharda.webp",
          t("Hoogleraar Business & Spiritualiteit", "Full Professor of Business & Spirituality"),
          "Nyenrode Business Universiteit",faculty+"sharda-nandram","https://nl.linkedin.com/in/shardanandram/nl",
@@ -61,7 +75,7 @@ def speaker_directory(lang, home):
         invite = f' <a class="textlink" href="invitation-{lang}.html">{t("Lees haar uitnodiging","Read her invitation")}</a>' if key == "sharda-nandram" else ""
         cards[sort_names[key]] = f'''<article class="speaker-entry" id="{key}">
             <div class="speaker-heading">{image}<div><h3>{NAMES[key]}</h3>
-            <p>{title}<br><a href="{org_url}">{org}</a></p></div></div>
+            <p>{title}<br><a href="{org_url}">{org}</a></p>{org_logo(key)}</div></div>
             <details open><summary>{t("Profiel en bijdrage", "Profile and session")}<i aria-hidden="true"></i></summary>
             <p>{bio}</p><p>{event}</p>
             <div class="aside-links"><a class="textlink" href="{linkedin}" aria-label="LinkedIn · {NAMES[key]}">LinkedIn</a>{orcid}{invite}</div></details></article>'''
